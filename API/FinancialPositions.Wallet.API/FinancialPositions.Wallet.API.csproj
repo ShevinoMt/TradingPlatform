@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+    <DockerfileContext>..\..</DockerfileContext>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.0" />
+    <PackageReference Include="RedLock.net" Version="2.3.2" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
+    <PackageReference Include="StackExchange.Redis" Version="2.12.14" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Infrastructure\FinancialPositions.Infrastructure.MessageBus.RabbitMq\FinancialPositions.Infrastructure.MessageBus.RabbitMq.csproj" />
+    <ProjectReference Include="..\..\Repositories\FiancialPositions.Repositories.Core\FiancialPositions.Repositories.Core.csproj" />
+    <ProjectReference Include="..\..\Repositories\FinancialPositions.Wallet.Repositories.EF\FinancialPositions.Wallet.Repositories.EF.csproj" />
+    <ProjectReference Include="..\..\Services\FinancialPositions.Wallet.Services.Core\FinancialPositions.Wallet.Services.Core.csproj" />
+    <ProjectReference Include="..\..\Services\FinancialPositions.Wallet.Services\FinancialPositions.Wallet.Services.csproj" />
+  </ItemGroup>
+
+</Project>

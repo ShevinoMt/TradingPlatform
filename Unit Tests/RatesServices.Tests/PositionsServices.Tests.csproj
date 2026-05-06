@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="8.0.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="Moq" Version="4.20.72" />
+    <PackageReference Include="xunit" Version="2.5.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Repositories\FiancialPositions.Repositories.Core\FiancialPositions.Repositories.Core.csproj" />
+    <ProjectReference Include="..\..\Repositories\FinancialPositions.PositionsServices.Repositories.EF\FinancialPositions.PositionsServices.Repositories.EF.csproj" />
+    <ProjectReference Include="..\..\Repositories\FinancialPositions.Wallet.Repositories.EF\FinancialPositions.Wallet.Repositories.EF.csproj" />
+    <ProjectReference Include="..\..\Services\FinancialPositions.PositionsServices.Services\FinancialPositions.PositionsServices.Services.csproj" />
+    <ProjectReference Include="..\..\Services\FinancialPositions.Wallet.Services\FinancialPositions.Wallet.Services.csproj" />
+    <ProjectReference Include="..\..\Services\FinancialPositions.Wallet.Services.Core\FinancialPositions.Wallet.Services.Core.csproj" />
+    <ProjectReference Include="..\..\Services\FinancialPositions.MatchingEngine.Services\FinancialPositions.MatchingEngine.Services.csproj" />
+    <ProjectReference Include="..\..\Services\FinancialPositions.MatchingEngine.Services.Core\FinancialPositions.MatchingEngine.Services.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+</Project>

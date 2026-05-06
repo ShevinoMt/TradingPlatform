@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="8.0.0" />
+    <PackageReference Include="RedLock.net" Version="2.3.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Infrastructure\FinancialPositions.Infrastructure.MessageBus.Core\FinancialPositions.Infrastructure.MessageBus.Core.csproj" />
+    <ProjectReference Include="..\..\Repositories\FiancialPositions.Repositories.Core\FiancialPositions.Repositories.Core.csproj" />
+    <ProjectReference Include="..\FinancialPositions.Wallet.Services.Core\FinancialPositions.Wallet.Services.Core.csproj" />
+  </ItemGroup>
+
+</Project>

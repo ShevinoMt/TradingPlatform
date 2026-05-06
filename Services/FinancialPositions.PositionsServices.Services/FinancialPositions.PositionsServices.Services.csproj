@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.0" />
+      <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Infrastructure\FinancialPositions.Infrastructure.MessageBus.Core\FinancialPositions.Infrastructure.MessageBus.Core.csproj" />
+    <ProjectReference Include="..\..\Repositories\FiancialPositions.Repositories.Core\FiancialPositions.Repositories.Core.csproj" />
+    <ProjectReference Include="..\FinancialPositions.PositionsServices.Services.Core\FinancialPositions.PositionsServices.Services.Core.csproj" />
+  </ItemGroup>
+
+</Project>
